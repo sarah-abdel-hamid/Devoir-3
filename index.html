@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire usthb</title>
+</head>
+<body style="background-color:rgb(158, 185, 237);">
+    <h2>"Ce site vous permet de consulter le nombre de nouveaux bacheliers  et leurs spécialités à l’USTHB."
+
+</h2>
+<p>Afin de recenser les nouveaux bacheliers et leurs spécialités à l’USTHB pour l’année universitaire 2025–2026, nous vous invitons à remplir ce formulaire: </p>
+ <form>
+<label> Nom :</label>
+ <input type="text" placeholder="Votre Nom" required> <br> <br>
+ <div>
+ <label> Email :</label>
+ <input type="text" placeholder="exemple@mail.com"> <br> <br>
+</div>
+
+<div>
+ <label> Mot de passe :</label>
+ <input type="password" > <br> <br>
+ </div>
+
+ <div>
+ <label>Âge :</label>
+ <input type="number" placeholder="Votre age"> <br> <br>
+ </div>
+
+ <div>
+ <label>Date de naissance :</label>
+ <input type="date"> <br> <br>
+</div>
+<div>
+    <label>Genre :</label> <br>
+    <input type="radio" id="femme" name="genre" value="femme">
+    <label for="femme">Femme</label> <br>
+    <input type="radio" id="homme" name="genre" value="homme">
+    <label for="homme">Homme</label>
+</div>
+<label for="spécialité">Veuillez sélectionner votre spécialité:</label> <br>
+<select name="spécialité">
+    <option value="">--sélectionnez--</option>
+    <option value="SM">Science de la matiere</option>
+    <option value="ST">Science et technologie</option>
+    <option value="math_appliquees">Mathématiques Appliquées</option>
+    <option value="biologie">Biologie</option>
+   <option value="geologie">Géologie</option>
+   <option value="informatique">Informatique</option>
+   <option value="Mathématiques">Mathématiques</option>
+
+</select>
+<div>
+ <label>À quel point aimez-vous votre spécialité ?</label>
+<input type="range">
+</div>
+<div>
+    <label>Pourquoi vous avez choisissez cette spécialité ?</label> <br>
+    <textarea placeholder="écrivez ici ..." rows="4" cols="50"></textarea>
+</div>
+<div>
+    <label for="releve">Insérez votre relevé de notes du bac :</label><br>
+<input type="file" id="releve" name="releve" accept=".pdf,.jpg,.jpeg,.png">
+
+</div>
+
+<button type="submit">S'inscrire</button> 
+<button type="reset">Réinitialiser</button> <br>
+ </form>
+<label> Bienvenue à l’USTHB ! Voici une vidéo pour mieux nous connaître.
+
+</label> <br>
+<video  width="640" height="360" controls src="mp4\AQOXFXsuIJa1dPC5T_Mlaowh9hCx-i6fux0LR8GpsfJ5uc4Hr2dWCbO9QRJVg5BLpoVWyTuUDdsMqraHNsMvxCzPRve15a758zJOmtkF7kKgTcFEd3f-MBuNcpc20opxX2OK1iQnxQ.mp4"></video>
+
+
+    <table border="1">
+  <thead>
+    <tr>
+      <th>Nom</th>
+      <th>Spécialité</th>
+      <th>Aime sa spécialité</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Amira B.</td>
+      <td>Mathématiques Appliquées</td>
+      <td>✔️</td>
+    </tr>
+    <tr>
+      <td>Yacine M.</td>
+      <td>Informatique</td>
+      <td>✔️</td>
+    </tr>
+    <tr>
+      <td>Sami K.</td>
+      <td>Géologie</td>
+      <td>❌</td>
+    </tr>
+    <tr>
+      <td>Rania T.</td>
+      <td>Science et technologie</td>
+      <td>✔️</td>
+    </tr>
+    <tr>
+      <td>Houda L.</td>
+      <td>Biologie</td>
+      <td>❌</td>
+    </tr>
+  </tbody>
+</table>
+
+
+</body>
+</html>
